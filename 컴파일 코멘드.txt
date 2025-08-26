@@ -1,0 +1,9 @@
+
+
+pyinstaller --noconfirm --windowed --onefile --name "HF-Auto" --icon=HF_icon.ico HF_main.py
+
+
+
+pyinstaller --noconfirm  --onefile --name "HF-Auto-Debug" --icon=HF_icon.ico HF_main.py
+
+
